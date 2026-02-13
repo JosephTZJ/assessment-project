@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\PropertyValuation.Application\PropertyValuation.Application.csproj" />
+    <ProjectReference Include="..\PropertyValuation.Infrastructure\PropertyValuation.Infrastructure.csproj" />
+    <ProjectReference Include="..\PropertyValuation.Domain\PropertyValuation.Domain.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>

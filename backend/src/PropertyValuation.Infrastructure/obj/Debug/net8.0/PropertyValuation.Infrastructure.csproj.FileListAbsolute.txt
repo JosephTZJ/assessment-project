@@ -1,0 +1,17 @@
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Infrastructure\bin\Debug\net8.0\PropertyValuation.Infrastructure.deps.json
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Infrastructure\bin\Debug\net8.0\PropertyValuation.Infrastructure.dll
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Infrastructure\bin\Debug\net8.0\PropertyValuation.Infrastructure.pdb
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Infrastructure\bin\Debug\net8.0\PropertyValuation.Application.dll
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Infrastructure\bin\Debug\net8.0\PropertyValuation.Domain.dll
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Infrastructure\bin\Debug\net8.0\PropertyValuation.Domain.pdb
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Infrastructure\bin\Debug\net8.0\PropertyValuation.Application.pdb
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Infrastructure\obj\Debug\net8.0\PropertyValuation.Infrastructure.csproj.AssemblyReference.cache
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Infrastructure\obj\Debug\net8.0\PropertyValuation.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Infrastructure\obj\Debug\net8.0\PropertyValuation.Infrastructure.AssemblyInfoInputs.cache
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Infrastructure\obj\Debug\net8.0\PropertyValuation.Infrastructure.AssemblyInfo.cs
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Infrastructure\obj\Debug\net8.0\PropertyValuation.Infrastructure.csproj.CoreCompileInputs.cache
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Infrastructure\obj\Debug\net8.0\Property.38491908.Up2Date
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Infrastructure\obj\Debug\net8.0\PropertyValuation.Infrastructure.dll
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Infrastructure\obj\Debug\net8.0\refint\PropertyValuation.Infrastructure.dll
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Infrastructure\obj\Debug\net8.0\PropertyValuation.Infrastructure.pdb
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Infrastructure\obj\Debug\net8.0\ref\PropertyValuation.Infrastructure.dll

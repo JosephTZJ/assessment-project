@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "PropertyValuation.Domain/1.0.0": {
+        "runtime": {
+          "PropertyValuation.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PropertyValuation.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

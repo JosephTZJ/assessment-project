@@ -1,0 +1,11 @@
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Domain\bin\Debug\net8.0\PropertyValuation.Domain.deps.json
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Domain\bin\Debug\net8.0\PropertyValuation.Domain.dll
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Domain\bin\Debug\net8.0\PropertyValuation.Domain.pdb
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Domain\obj\Debug\net8.0\PropertyValuation.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Domain\obj\Debug\net8.0\PropertyValuation.Domain.AssemblyInfoInputs.cache
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Domain\obj\Debug\net8.0\PropertyValuation.Domain.AssemblyInfo.cs
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Domain\obj\Debug\net8.0\PropertyValuation.Domain.csproj.CoreCompileInputs.cache
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Domain\obj\Debug\net8.0\PropertyValuation.Domain.dll
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Domain\obj\Debug\net8.0\refint\PropertyValuation.Domain.dll
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Domain\obj\Debug\net8.0\PropertyValuation.Domain.pdb
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Domain\obj\Debug\net8.0\ref\PropertyValuation.Domain.dll

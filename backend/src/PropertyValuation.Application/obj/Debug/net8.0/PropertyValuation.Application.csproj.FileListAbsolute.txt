@@ -1,0 +1,15 @@
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Application\bin\Debug\net8.0\PropertyValuation.Application.deps.json
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Application\bin\Debug\net8.0\PropertyValuation.Application.dll
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Application\bin\Debug\net8.0\PropertyValuation.Application.pdb
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Application\bin\Debug\net8.0\PropertyValuation.Domain.dll
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Application\bin\Debug\net8.0\PropertyValuation.Domain.pdb
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Application\obj\Debug\net8.0\PropertyValuation.Application.csproj.AssemblyReference.cache
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Application\obj\Debug\net8.0\PropertyValuation.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Application\obj\Debug\net8.0\PropertyValuation.Application.AssemblyInfoInputs.cache
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Application\obj\Debug\net8.0\PropertyValuation.Application.AssemblyInfo.cs
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Application\obj\Debug\net8.0\PropertyValuation.Application.csproj.CoreCompileInputs.cache
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Application\obj\Debug\net8.0\Property.749C50C8.Up2Date
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Application\obj\Debug\net8.0\PropertyValuation.Application.dll
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Application\obj\Debug\net8.0\refint\PropertyValuation.Application.dll
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Application\obj\Debug\net8.0\PropertyValuation.Application.pdb
+C:\laragon\www\assessment\assessment-project\backend\src\PropertyValuation.Application\obj\Debug\net8.0\ref\PropertyValuation.Application.dll
